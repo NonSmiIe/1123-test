@@ -482,26 +482,25 @@
     ]
   },
   "packageFolders": {
-    "/Users/denissheverdin/.nuget/packages/": {}
+    "/home/user/.nuget/packages/": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/denissheverdin/Desktop/work/piche/test-repo/BookStoreApi/BookStoreApi.csproj",
+      "projectUniqueName": "/home/user/project/BookStoreApi.csproj",
       "projectName": "BookStoreApi",
-      "projectPath": "/Users/denissheverdin/Desktop/work/piche/test-repo/BookStoreApi/BookStoreApi.csproj",
-      "packagesPath": "/Users/denissheverdin/.nuget/packages/",
-      "outputPath": "/Users/denissheverdin/Desktop/work/piche/test-repo/BookStoreApi/obj/",
+      "projectPath": "/home/user/project/BookStoreApi.csproj",
+      "packagesPath": "/home/user/.nuget/packages/",
+      "outputPath": "/home/user/project/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "/Users/denissheverdin/.nuget/NuGet/NuGet.Config"
+        "/home/user/.nuget/NuGet/NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net8.0"
       ],
       "sources": {
-        "https://api.nuget.org/v3/index.json": {},
-        "https://nuget.pkg.github.com/piche-eu/index.json": {}
+        "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
         "net8.0": {
@@ -553,7 +552,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.300/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/9.0.312/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
